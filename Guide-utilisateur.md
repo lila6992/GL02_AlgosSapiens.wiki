@@ -8,6 +8,8 @@ Il permet aux enseignants de rechercher et de visualiser des questions à partir
 
 Pour connaître les différentes commandes, il suffit de taper node .\caporalCli.js help dans le terminal.
 
+Les différentes commandes ainsi que leur fonction s'affiche : 
+
     check                                Vérifier si la collection sélectionnée est valide
     list                                 Afficher toutes les questions
     explore                              Afficher les questions dans la collection
