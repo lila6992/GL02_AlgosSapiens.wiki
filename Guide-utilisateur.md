@@ -1,6 +1,6 @@
 Ce guide est destiné aux utilisateurs du logiciel.
 
-**## But du logiciel**
+## **But du logiciel**
 
 Ce logiciel est un utilitaire en ligne de commande conçu pour faciliter la création et la gestion de tests au format GIFT, spécifiquement pour le ministère de l'Éducation nationale de la République de Sealand (SRYEM). 
 
