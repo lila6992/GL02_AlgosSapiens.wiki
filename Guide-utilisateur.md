@@ -1,12 +1,19 @@
 Ce guide est destiné aux utilisateurs du logiciel.
 
-## **But du logiciel**
+## **Objectif du logiciel**
 
 Ce logiciel est un utilitaire en ligne de commande conçu pour faciliter la création et la gestion de tests au format GIFT, spécifiquement pour le ministère de l'Éducation nationale de la République de Sealand (SRYEM). 
 
 Il permet aux enseignants de rechercher et de visualiser des questions à partir d'une banque de données certifiée. Ils peuvent composer et créer des examens en respectant des critères de qualité (nombre de questions et unicité). Ils peuvent aussi vérifier la validité d'une collection (liste de questions déjà sélectionnée), compter le nombre de questions d'une collection, générer les statistiques d'un examen à partir du fichier GIFT et générer des fichiers d'identification au format VCard.
 
-Pour connaître les différentes commandes, il suffit de taper node .\caporalCli.js help dans le terminal.
+## Installation
+
+Afin d'utiliser ce logiciel, une installation de dépendances est nécéssaire. Il faut tout d'abord installer les modules npm en tapant *npm install* dans le terminal. Ensuite il faut installer d'autres modules avec *npm install chalk*, *npm install inquirer* et *npx jasmine*. 
+
+
+## Fonctionnement
+
+Pour connaître les différentes commandes, il suffit de taper *node .\caporalCli.js help* dans le terminal.
 
 Les différentes commandes ainsi que leur fonction s'affiche : 
 
@@ -42,4 +49,5 @@ Les différentes commandes ainsi que leur fonction s'affiche :
 
   L'utilisation des commandes sera aussi noté : caporalCli.js <command> [ARGUMENTS...] [OPTIONS...]
 
-  Par exemple, pour connaître les différentes options de la commande list, il suffira de taper caporalCli.js list --help dans le terminal.
+  Par exemple, pour afficher toutes les questions et il faudra taper *node .\caporalCli.js list*
+  Et pour connaître les différentes options de la commande list, il suffira de taper *node .\caporalCli.js list --help* dans le terminal.
