@@ -12,6 +12,7 @@ Le programme est organisé en plusieurs fichier distincts :
 
 ## Maintenance réalisée
 Avant l'étape de maintenance, il a été nécessaire d'effectuer des tests et d'identifier les bugs a corriger grâce à différents scénarios de tests tous recensés dans une cahier de recette disponible [ici](https://docs.google.com/document/d/1xo-h9RcGza3b5L224hoWEJoxuyB6RY3DBEBRE0tO_fU/edit?usp=sharing). 
+
 Lors de notre maintenance, nous avons rectifié quelques bugs et apporté quelques améliorations dans le projet. 
 
 Premièrement, nous avons fait en sorte que lors de la création de VCard, le nom du fichier ne soit pas toujours le même et n'écrase pas le précédent. 
